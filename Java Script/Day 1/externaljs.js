@@ -1,0 +1,1 @@
+document.getElementById("heading").innerHTML="this is external JS";

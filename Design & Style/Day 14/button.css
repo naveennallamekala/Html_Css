@@ -1,0 +1,23 @@
+.bth-download{
+    color: #fff;
+    background-color: #000;
+    padding: 7px 15px;
+    border: 0px;
+    border-radius: 30px 30px 5px 30px;
+    border-radius: 17px 17px 3px 17px;
+}
+.btn-register{
+    border:1px solid #ffe484;
+    background-color: transparent;
+    color: #ffe484;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+.btn-register:hover{
+    color: #000;
+    background-color: #ffe484;
+}
+div{
+    margin-top: 5px;
+   background-color:  #7952b3;
+}

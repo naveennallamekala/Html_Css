@@ -1,0 +1,62 @@
+/* div{
+   border: 1px solid;
+   width: 20px;
+   border-radius: 50%;
+}
+div i{
+    display: block;
+    margin-top: 20px;
+} */
+.phone-con{
+    height: 50px;
+    width: 50px;
+    border: 1px solid;
+    border-radius: 50%;
+}
+.phone-icon{
+    width: 20px;
+    /* border: solid; */
+    /* margin-left: 15px;
+    margin-top: 15px; */
+    margin: 16px 0px 0px 16px;
+    transition: 0.4s;
+}
+.phone-icon:hover{
+    transform: rotateY(180deg);
+}
+#div1{
+    height: 50px;
+    width: 50px;
+    border: 1px solid;
+    border-radius: 65% 39% 50% 0%;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    transform: rotate(135deg);
+    margin-left: 5px;
+}
+#div2{
+    /* border: 1px solid; */
+    width: 55px;
+    margin-bottom: ;
+}
+.water-drop{
+    height: 100px;
+    width: 100px;
+    border: 1px solid;
+    margin: 30px;
+    border-radius:130px 130px 130px 0px;
+    transform: rotate(133deg);
+}
+.water-drop:hover{
+    background-color: lightblue;
+    border: none;
+}
+.move{
+    height: 100px;
+    width: 100px;
+    border: solid;
+    transform: translateX(30px);
+    transform: translateY(120px);
+    transform: translate(50px,-10px);
+}
+/* today; */

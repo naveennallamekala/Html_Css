@@ -1,0 +1,39 @@
+#table-1{
+    width: 70%;
+    /* it is same as cellspacing */
+    border-collapse: collapse;  /* cellspacing="0" */
+    border-bottom: 2px solid rgba(42, 120, 146, 0.673);
+}
+#table-1, #table-1 th,td{
+    border: 1px solid rgba(0, 0, 0, 0.705);
+}
+/* table th{
+    border: 2px solid lightgreen;
+}
+table td{
+    border: 2px solid lightgreen;
+} */
+#table-1 thead tr{
+    background-color: darkgoldenrod;
+    color: white;
+}
+#table-1 thead tr:hover{
+    text-align: left;
+}
+#table-1 tfoot{
+     text-align: center;
+     color: white  ;
+     background-color: rgb(121 111 144);
+}
+#table-1 tbody tr td {
+    text-align: right;
+}
+#table-1 tbody tr td:first-child{
+    text-align: left;
+}
+#table-1 tbody tr:nth-child(even){
+    background-color: rgba(184, 135, 11, 0.401);
+}
+#table-1 tbody tr:nth-child(even):hover{
+    background-color: rgba(184, 135, 11, 0.829);
+}

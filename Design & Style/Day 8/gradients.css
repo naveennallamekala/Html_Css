@@ -1,0 +1,34 @@
+body{
+    margin:0;
+}
+p{
+    height: 400px;
+    background-color: #ff00ff
+}
+#div1{
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.49),rgba(0, 0, 0, 0.581),black),url(./WhatsApp\ Image\ 2025-07-05\ at\ 12.24.37_edd020d7.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: fixed;
+}
+ {
+    height:100vh;
+    /* gradients */
+    /* direction */
+    /* background-image: linear-gradient(to left,orange,white,green); */
+    /* size */
+    /* background-image: radial-gradient(orange,white,green); */
+    /* background-image: linear-gradient(to right top, #87b3f4, #13d1ff, #00e9e9, #6ffab5, #d8ff80); */
+    /* background-image: linear-gradient(to right bottom, #62f0fd, #43e2ff, #62d0ff, #9ab9ff, #cf9cff); */
+    /* background-image: linear-gradient(to top, #ffb223, #ffab76, #ffb5b9, #ffccea, #ffe5ff, #e7edff, #cff5ff, #c6fbff, #74fff5, #00ffd0, #00ff91, #00fb2b); */
+    /* background: url(./WhatsApp\ Image\ 2025-07-05\ at\ 12.24.37_edd020d7.jpg) no-repeat fixed center/cover; */
+}
+div{
+    height: 100vh;
+    background-image: linear-gradient(rgba(135, 207, 235, 0.507),
+                                      rgba(255, 255, 255, 0.381)),
+    url(https://cdn.pixabay.com/photo/2025/06/06/07/15/white-owl-9644261_960_720.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}

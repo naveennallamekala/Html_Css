@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+box-sizing: border-box;
+}
+div{
+    /* height:height+padding(tb)+border(tb) */
+    height: 100px;
+    /* width: width+padding(lr)+border(lr) */
+    /* to avoid thsi we use box-sizing:border-box */
+    width: 100px;
+    border: 2px solid black;
+    background-color: aquamarine;
+    padding: 40px;
+
+    
+}
+section{
+    height: 100px;
+    width: 100px;
+    border: 2px solid;
+    background-color: blueviolet;
+}

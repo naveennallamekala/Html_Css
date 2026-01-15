@@ -1,0 +1,54 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    /* background-image: url(./solar.jpg); */
+background:no-repeat fixed url(https://cdn.pixabay.com/photo/2016/11/29/07/21/astronomy-1868065_1280.jpg) top/cover
+}
+.container{
+   height: 200px;
+   width: 200px;
+   margin: 0 auto;
+   margin-top: 80px;
+}
+.moon{
+    height: 150px;
+    width: 150px;
+    /* border: 1px solid white; */
+    border-radius: 50%;
+    position: relative;
+    margin: o auto;
+    /* border: solid; */
+}
+.moonimage{
+    height: 150px;
+    width: 150px;
+    /* border: 1px solid; */
+    animation: moon 3s linear infinite;
+}
+.moonimage img{
+    height: 50px;
+    width: 50px;
+}
+@keyframes moon {
+    100%{
+        transform: rotate(360deg);
+    }    
+}
+.earth img{
+    height: 75px;
+    width: 75px;
+    position: absolute;
+    top: 33px;
+    left: 35px;
+}
+.earth img{
+    animation:earth 3s linear infinite ;
+}
+@keyframes earth{
+    to{
+        transform: rotate(360deg);
+    }
+}

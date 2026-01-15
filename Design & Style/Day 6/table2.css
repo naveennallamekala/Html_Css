@@ -1,0 +1,17 @@
+table {
+    border-collapse: collapse;
+    background-color:  rgba(13, 13, 173, 0.653);
+    color: white;
+    text-align: center;
+}
+thead {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+tbody tr:nth-child(even) {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+tbody tr:hover {
+    background: rgba(120, 200, 46, 0.471);
+}

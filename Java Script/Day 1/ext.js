@@ -1,0 +1,1 @@
+document.getElementById("heading").innerHTML="hi this is external jss for two html"

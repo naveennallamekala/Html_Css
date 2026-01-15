@@ -1,0 +1,28 @@
+#task{
+    border-collapse: collapse;
+    border-bottom: 5px solid rgba(10, 118, 69, 0.92);
+    border-spacing: 10px;
+    width: 50%;
+}
+#task thead tr{
+     background-color: #008564; rgba(10, 118, 69, 0.927);
+     color: white;
+}
+#task tbody tr:nth-child(2){
+    color: rgb(1 152 122);
+    background-color: lavender;
+    font-weight: bold;
+    border-bottom: 1px solid grey;
+    border-top: 1px solid grey;
+}
+#task thead tr th:first-child {
+ border-radius:5px 0px 0px 0px;
+}
+#task thead tr th:last-child {
+border-radius:0px 5px 0px 0px;
+}
+#task tbody tr td{
+  text-align: center;
+}
+
+2 complex tables

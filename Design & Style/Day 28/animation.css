@@ -1,0 +1,27 @@
+.timing{
+    height: 100px;
+    width: 100px;
+    background-color: aquamarine;
+    margin-top: 10px;
+    animation: move 10s;
+}
+#timing1{
+    animation-timing-function: ease;
+}
+#timing2{
+    animation-timing-function: ease-in;
+}
+#timing3{
+    animation-timing-function: ease-out;
+}
+#timing4{
+    animation-timing-function: ease-in-out;
+}
+#timing5{
+    animation-timing-function: linear;
+}
+@keyframes move {
+    to{
+        transform: translate(80vw);    
+    }
+}

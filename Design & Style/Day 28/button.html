@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        button{
+            margin: 0 auto;
+            display: block;
+            padding: 10px 20px ;
+            border-radius: 25px;
+            border: none;
+            background-color: gold;
+            color: black;
+            margin-top: 300px;
+            animation: button 1s infinite linear; 
+            cursor: pointer;
+            transition: 2s;
+        }
+        /* @keyframes button:focus {
+            10%{
+                background-color: pink;
+            }
+            70%{
+                transform: rotate(360deg);
+                background-color: pink;
+            }
+            100%{
+                transform: rotate(0deg);
+            }
+        } */
+        button:focus{
+            transform: rotate(360deg);
+            background-color: pink;
+        }
+    </style>
+</head>
+<body>
+    <button>Click Me!</button>
+</body>
+</html>

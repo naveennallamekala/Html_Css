@@ -1,0 +1,283 @@
+:root {
+    --primary-bg-light: #f0f2f5; 
+    --secondary-bg-light: #ffffff;
+    --accent-color-light-1: #b2f5d4; 
+    --accent-color-light-2: linear-gradient(rgba(81, 216, 137, 0.664),#d1d686);
+    --text-color-dark: #333; 
+    --heading-color-blue: #0056b3; 
+    --heading-color-orange: #d83b01; 
+    --link-hover-color: #007bff; 
+    --button-primary-gradient: linear-gradient(to right, #007bff, #0056b3); 
+    --border-color-light: rgba(0, 0, 0, 0.1); 
+    --border-color-medium: rgba(0, 0, 0, 0.2); 
+    --input-bg-light: rgba(255, 255, 255, 0.8); 
+    --input-border-light: #ccc; 
+    --spacing-xs: 5px;
+    --spacing-sm: 10px;
+    --spacing-md: 15px;
+    --spacing-lg: 25px;
+    --spacing-xl: 30px;
+    --font-size-h1: 2.5em; 
+    --font-size-h2: 1.8em; 
+    --font-size-h3: 1.8em; 
+    --font-size-body: 1.1em;
+    --font-size-small: 0.9em; 
+    --border-radius-sm: 8px;
+    --border-radius-md: 10px;
+    --border-radius-lg: 25px;
+    --shadow-sm: 0 4px 10px rgba(0, 0, 0, 0.2);
+    --shadow-md: 0 6px 15px rgba(0, 0, 0, 0.3);
+    --shadow-lg: 0 12px 20px rgba(0, 0, 0, 0.2);
+    --shadow-hover: 0 10px 20px rgba(0, 0, 0, 0.15);
+    --transition-speed-normal: 0.3s ease-in-out;
+    --transition-speed-fast: 0.2s ease-out;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif; 
+    background-image: linear-gradient(#6095b4, #fff);
+    color: var(--text-color-dark);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+body.light-theme {
+    background-color: var(--primary-bg-light); 
+    color: var(--text-color-dark);
+}
+
+#head {
+    width: 90%;
+    text-align: center;
+    padding: var(--spacing-lg);
+    margin: var(--spacing-sm) auto var(--spacing-lg);
+    background-color: var(--accent-color-light-1);
+    border-radius: var(--border-radius-md);
+    box-shadow: var(--shadow-sm);
+    transition: transform var(--transition-speed-normal), box-shadow var(--transition-speed-normal);
+}
+
+#head:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+#head h1 {
+    font-size: var(--font-size-h1);
+    margin-bottom: var(--spacing-xs);
+    color: var(--text-color-dark);
+}
+
+#head p {
+    font-size: var(--font-size-p);
+    color: #555;
+}
+
+/* --- Dashboard Container --- */
+.dashboard-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--spacing-lg);
+    padding: 0 var(--spacing-md) var(--spacing-lg);
+    flex-grow: 1;
+}
+
+/* --- Profile Card (#profile_card) --- */
+#profile_card {
+    background-image: var(--accent-color-light-2);
+    padding: var(--spacing-xl);
+    width: 30%;
+    min-width: 280px;
+    height: auto; /* ADJUSTED: This allows the height to be determined by content */
+    margin: 0 auto;
+    border-radius: var(--border-radius-md);
+    font-size: var(--font-size-body);
+    box-shadow: var(--shadow-sm);
+    transition: transform var(--transition-speed-normal), box-shadow var(--transition-speed-normal);
+}
+
+#profile_card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-hover);
+}
+
+#profile_card h2 {
+    font-size: var(--font-size-h2);
+    margin-bottom: var(--spacing-md);
+    color: var(--heading-color-blue);
+}
+
+#profile_card hr {
+    border: none;
+    border-top: 2px solid var(--border-color-light);
+    width: 80%;
+    margin-bottom: var(--spacing-md);
+}
+
+#profile_card p {
+    margin-bottom: var(--spacing-sm);
+    color: var(--text-color-dark);
+}
+
+.section-name, .section-hobby, .section-color {
+    display: inline-block;
+    font-weight: 600;
+    margin-right: var(--spacing-xs);
+    color: inherit;
+}
+
+/* --- Daily Goal Tracker (#goal_tracker) --- */
+#goal_tracker {
+    background-color: var(--accent-color-light-1);
+    padding: var(--spacing-xl);
+    height: auto; /* Adjusted: Allows height to adjust */
+    width: 30%;
+    min-width: 280px;
+    margin: 0 auto;
+    border-radius: var(--border-radius-md);
+    font-size: var(--font-size-body);
+    margin-top: var(--spacing-md);
+    box-shadow: var(--shadow-sm);
+    transition: transform var(--transition-speed-normal), box-shadow var(--transition-speed-normal);
+}
+
+#goal_tracker:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-hover);
+}
+
+#goal_tracker h3 {
+    font-size: var(--font-size-h3);
+    margin-bottom: var(--spacing-md);
+    color: var(--heading-color-orange);
+}
+
+#goal_tracker hr {
+    border: none;
+    border-top: 2px solid var(--border-color-medium);
+    margin: var(--spacing-md) 0;
+}
+
+input[type="datetime-local"] {
+    width: 100%;
+    padding: var(--spacing-sm) var(--spacing-md);
+    margin-bottom: var(--spacing-md);
+    border: 1px solid var(--input-border-light);
+    border-radius: var(--border-radius-sm);
+    background-color: var(--input-bg-light);
+    font-size: var(--font-size-small);
+    color: var(--text-color-dark);
+    transition: all var(--transition-speed-fast);
+}
+
+input[type="datetime-local"]:focus {
+    outline: none;
+    border-color: var(--link-hover-color);
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+}
+
+label {
+    display: block;
+    margin-bottom: var(--spacing-sm);
+    cursor: default;
+    color: var(--text-color-dark);
+    transition: color var(--transition-speed-fast), transform var(--transition-speed-fast);
+}
+
+label:hover {
+    color: var(--link-hover-color);
+    transform: translateX(5px);
+}
+
+input[type="checkbox"] {
+    margin-right: var(--spacing-sm);
+    transform: scale(1.1);
+    transition: transform var(--transition-speed-fast);
+}
+
+input[type="checkbox"]:hover {
+    transform: scale(1.2);
+}
+
+.submit {
+    background: var(--button-primary-gradient);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: var(--border-radius-lg);
+    cursor: default;
+    display: block;
+    margin: var(--spacing-lg) auto 0;
+    font-weight: bold;
+    box-shadow: var(--shadow-sm);
+    transition: background var(--transition-speed-normal), transform var(--transition-speed-normal), box-shadow var(--transition-speed-normal);
+}
+
+.submit:hover {
+    background: linear-gradient(to right, #0056b3, #007bff);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+    #head {
+        width: 95%;
+        padding: var(--spacing-md);
+    }
+
+    #head h1 {
+        font-size: 2em;
+    }
+
+    .dashboard-container {
+        flex-direction: column;
+        align-items: center;
+        padding: 0 var(--spacing-sm) var(--spacing-lg);
+    }
+
+    #profile_card,
+    #goal_tracker {
+        width: 95%;
+        min-width: unset;
+        margin-top: var(--spacing-md);
+        padding: var(--spacing-lg);
+    }
+
+    #profile_card h2,
+    #goal_tracker h3 {
+        font-size: 1.5em;
+    }
+
+    input[type="datetime-local"],
+    .submit {
+        padding: var(--spacing-sm) var(--spacing-md);
+        font-size: 1em;
+    }
+}
+
+@media (max-width: 480px) {
+    #head h1 {
+        font-size: 1.8em;
+    }
+    #head p {
+        font-size: 1em;
+    }
+    .dashboard-container {
+        gap: var(--spacing-md);
+    }
+    #profile_card,
+    #goal_tracker {
+        padding: var(--spacing-md);
+    }
+}

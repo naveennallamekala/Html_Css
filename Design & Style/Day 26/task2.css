@@ -1,0 +1,228 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(224, 223, 222);
+}
+
+.div {
+    width: 500px;
+    height: 150px;
+    border: solid 2px #057fe9;
+    border-radius: 8px;
+    background-color: #fff;
+    margin: 10px;
+    position: relative;
+    transition: 0.5s;
+} 
+.div:hover{
+    /* border: solid #057fe9 ; */
+    border-left: 10px solid #057fe9; 
+} 
+.div img {
+    width: 70px;
+    position: absolute;
+    bottom:50px;
+    left: 10px;
+}
+
+.div h2 {
+    font-size: 20px;
+    text-transform: capitalize;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    position: absolute;
+    top: 20px;
+    left: 90px;
+}
+.div p {
+    color: #575353;
+    font-size: 15px;
+    position: absolute;
+    top: 50px;
+    left: 90px;
+}
+.div button{
+    font-size: 13px;
+    padding: 1px 4px;
+    color: rgb(126, 28, 219);
+}
+.btn-1{
+    font-weight: bold;
+    border: none; 
+    background-color: #ffff;
+   position: absolute;
+   bottom: 39px;
+   left:90px;
+}
+.btn-2{
+    font-family:'Times New Roman', Times, serif;
+    border-radius: 5px;
+    border: solid 1.5px rgb(126, 28, 219);
+    position: absolute;
+    right: 90px;
+    top: 23px;
+    
+}
+.div-1{
+    border-radius: 10px;
+    margin: 1px;
+    height: 60vh;
+    width: 95%;
+    background-image: linear-gradient( to right, rgb(0, 0, 39) ,rgb(7, 2, 67),rgb(1, 1, 119),blue,rgb(3, 3, 59));
+    position: relative;
+}
+.div-1 img{
+    width: 300px;
+    position: absolute;
+    right: 90px;
+    top: 50px;
+
+}
+.div-1 h1{
+    color: #ffff;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: absolute;
+    top: 30px;
+    left: 80px;
+}
+.div-1 p{
+    font-family:'Courier New', Courier, monospace;
+    font-size: 18px;
+     position: relative;
+     top: 90px;
+     left: 75px;
+    color: #ffff;
+    width: 500px;
+}
+button{
+    border-radius: 5px;
+    border: none;
+    padding:8px 8px;
+    color: #fff;
+    font-weight: bold;
+    position: absolute;
+}
+.btn-3{
+    left: 100px;
+    bottom: 50px;
+    background-color: rgb(29, 134, 43);
+}
+.btn-3:hover{
+    background-color: rgb(3, 169, 25);
+}
+.btn-4{
+    left: 300px;
+    bottom: 50px;
+    background-color: rgb(179, 131, 42);
+}
+.btn-4:hover{
+    background-color: rgb(182, 119, 4);
+}
+.div-3{
+    height: 100vh;
+    background-color: #ffff;
+    border: solid 0.2px rgb(143, 142, 140);
+    border-radius: 10px;
+    margin: 15px;
+    position: relative;
+}
+.div-3 h1{
+    font-size: 40px;
+    color: #e74949;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    position: absolute;
+    left: 370px;
+    top: 120px;
+}
+.div-3 p{
+    position: absolute;
+     left: 400px;
+    top: 220px;
+    /* border: solid; */
+    width: 200px;
+}
+/* .div-3 img{
+    width: 100px;
+} */
+.img-1{
+    position: absolute;
+    right: 100px;
+    width: 200px;
+}
+.img-2{
+    position: absolute; 
+    top: 50px;
+    left: 70px;
+}
+.img-3{
+    width: 80px;
+     position: absolute;
+    bottom: 100px;
+    left: 300px;
+}
+.img-4{
+    width: 40px;
+     position: absolute; 
+     right: 100px;
+     top: 200px;
+}
+.img-5{
+    width: 300px;
+     position: absolute; 
+     right: 100px;
+     top: 200px;
+}
+.div-4{
+    margin: 15px;
+    width: 280px;
+    height: 170px;
+    border: solid 0.5px rgb(192, 192, 192);
+    background-color: #ffff;
+    border-radius: 7px;
+   position: relative;
+}
+.coffeeimg{
+    position: absolute;
+    top: 20px;
+    left: 10px;
+    width: 90px;
+    border-radius: 9px;
+}
+.div-4 h1{
+    position: absolute;
+    top: 40px;
+    right: 20px;
+    font-size: 14px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.div-4 p{
+     position: absolute;
+    top: 60px;
+    right: 47px;
+    font-size: 9px;
+    font-family:'Courier New', Courier, monospace;
+}
+.btn-5{
+    position: absolute;
+    bottom:10px;
+    right: 10px;
+    padding: 7px 16px;
+    border-radius: 10px;
+    background-color: #057fe9;
+    cursor: pointer;
+}
+.p-1{
+    color: #4f4d4d;
+    position: absolute;
+    bottom: 30px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 15px;
+    left: 19px;
+}
+button{
+    cursor: pointer;
+}

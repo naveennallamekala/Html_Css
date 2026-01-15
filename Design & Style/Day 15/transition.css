@@ -1,0 +1,21 @@
+div{
+    height: 100px;
+    width: 100px;
+    border: solid;
+    background-color: blue;
+    /* transition-property:border-radius,background-color,border; */
+    /* transition-duration: 7s,15s,3s; */
+    /* short hand  */
+    /* transition: border-radius 7s,background-color 10s; */
+    transition: background-color 7s,border 10s;
+}
+/* div:hover{
+    border-radius: 50%;
+    background-color: blueviolet;
+    border: none;
+} */
+ div:hover{
+    background-color: transparent;
+    border: 10px dotted firebrick;
+    border-radius: 50%;
+ }

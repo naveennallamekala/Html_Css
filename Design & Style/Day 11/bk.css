@@ -1,0 +1,37 @@
+#bk1{
+   height: 464px;
+    width: 492px;
+    border: 1px solid;
+    border-radius: 10px;
+    color: rgb(80, 35, 20);
+}
+#bk1 img{
+    width: 100%;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+#bk1 p a:visited{
+    color: rgb(80, 35, 20);
+}
+button{
+    border-radius: 10px;
+    margin-left: 402px;
+    background-color: white;
+    color:rgb(80, 35, 20) ;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+#bk2{
+   height: 464px;
+    width: 492px;
+    border: 1px solid;
+    border-radius: 10px;
+    color: rgb(80, 35, 20);
+}
+#bk2 img{
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+#bk2 p a:visited{
+    color: rgb(80, 35, 20);
+}

@@ -1,0 +1,38 @@
+/* unvisited */
+/* a:link{
+    color:aquamarine
+}
+/* active
+a:active{
+    color: darkgoldenrod
+}
+/* visited
+a:visited{
+    color: greenyellow;
+} */
+ div p:first-child{
+    color: aqua;
+ }
+ div p:last-child{
+    color: brown;
+ }
+ /* series of number/even/odd */
+ div p:nth-child(even){
+    color: blueviolet;
+ }
+ /* div{
+    border-width: 1px;
+    /* solid/dotted/dashed/double/groove/ridge/none */
+    /* border-style: groove;
+    border-color: palevioletred;
+ } */
+div{
+   border: dotted 10px violet
+}
+div p{
+   border: 5px dotted silver
+}
+ button{
+    border-style: none;
+ }
+ 

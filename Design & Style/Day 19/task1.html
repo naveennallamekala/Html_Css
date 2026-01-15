@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Personal Dashboard</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #f0f0f0;
+      color: #333;
+      transition: all 0.3s ease;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    h1 {
+      font-size: 2em;
+      margin: 0;
+    }
+
+    .date-time {
+      font-size: 1.2em;
+      margin-top: 10px;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .card {
+      background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+      width: 300px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    .card h2 {
+      font-size: 1.5em;
+      margin-bottom: 10px;
+    }
+
+    button, .fake-button {
+      display: inline-block;
+      padding: 8px 15px;
+      margin: 5px 0;
+      border: none;
+      border-radius: 5px;
+      font-size: 1em;
+      background-color: #007bff;
+      color: white;
+      cursor: not-allowe
+      opacity: 0.7;
+    }
+
+    .reset-btn {
+      background-color: #dc3545;
+    }
+
+    /* Theme Toggle (CSS-only) */
+    .theme-switcher {
+      text-align: center;
+    }
+
+    #theme-toggle {
+      display: none;
+    }
+
+    #theme-toggle:checked ~ .container {
+      background-color: #121212;
+      color: #f0f0f0;
+    }
+
+    #theme-toggle:checked ~ .container .card {
+      background-color: #1e1e1e;
+      color: #f0f0f0;
+    }
+
+    label.theme-label {
+      display: inline-block;
+      background-color: #28a745;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-bottom: 20px;
+    }
+
+    label.theme-label:hover {
+      background-color: #1e7e34;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Personal Dashboard</h1>
+    <div class="date-time">Date & Time: 21 July 2025, 10:00 PM</div>
+  </header>
+
+  <!-- Theme toggle -->
+  <div class="theme-switcher">
+    <input type="checkbox" id="theme-toggle">
+    <label for="theme-toggle" class="theme-label">Toggle Theme</label>
+  </div>
+
+  <div class="container">
+    <!-- Profile Card -->
+    <div class="card">
+      <h2>Profile</h2>
+      <p><strong>Name:</strong> Naveen Kumar</p>
+      <p><strong>Favorite Hobby:</strong> Reading</p>
+      <p><strong>Favorite Color:</strong> Blue</p>
+    </div>
+
+    <!-- Daily Goal Tracker (static view) -->
+    <div class="card">
+      <h2>Daily Goals</h2>
+      <p>Water: 0 glasses</p>
+      <div class="fake-button">+1 Glass</div>
+
+      <p>Study: 0 minutes</p>
+      <div class="fake-button">+15 Min</div>
+
+      <p>Exercise: 0 workouts</p>
+      <div class="fake-button">+1 Workout</div>
+
+      <div class="fake-button reset-btn">Reset Today</div>
+    </div>
+
+    <!-- Theme Reminder Card -->
+    <div class="card">
+      <h2>Theme Info</h2>
+      <p>Use the green button above to switch between light and dark mode.</p>
+      <p>This is a CSS-only toggle.</p>
+    </div>
+  </div>
+
+</body>
+</html>

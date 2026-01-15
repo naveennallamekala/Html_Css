@@ -1,0 +1,29 @@
+#task1 thead tr th{
+ color: white;
+ background-color: rgba(134, 4, 177, 0.773);
+}
+#task1 thead tr{
+     border-bottom;: 2px solid  rgb(134, 4, 177)
+}
+#task1{
+    border-radius: 5px;
+     border-collapse: separate;
+     border-spacing: 0;
+    border: 2px solid rgb(134, 4, 177);
+}
+#task1 tbody tr:nth-child(odd){
+    color: white;
+    background-color: black;
+}
+#task1 tbody tr:nth-child(even){
+    color: white;
+    background-color: rgba(183, 43, 226, 0.638);
+    border: 2px solid rgb(134, 4, 177);
+}
+#task1 tbody tr td{
+    border: 2px solid  rgb(134, 4, 177)
+}
+#task1 tbody tr:hover{
+    color: rgb(255, 22, 22);
+    background-color: aqua;
+}

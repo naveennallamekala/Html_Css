@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+ul li{
+    display: inline-block;
+    text-transform: capitalize;
+    margin-top: 15px;
+    margin-left: 15px;
+}
+ul{
+     height: 50px;
+     background-color: rgb(136, 255, 0);
+     width: 100%;
+
+}
+ul li a{
+    text-decoration: none;
+    color: blue;
+}
+p{
+    font-size: 5rem;
+}

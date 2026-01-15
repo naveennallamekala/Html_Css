@@ -1,0 +1,126 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+div{
+height: 100vh;
+animation: bgImage 5s infinite;
+}
+@keyframes bgImage {
+    0%{
+        background: url(https://cdn.pixabay.com/photo/2018/12/08/07/52/eiffel-tower-3862939_960_720.jpg) no-repeat top/cover;
+    }
+    30%{
+        background: url(https://cdn.pixabay.com/photo/2018/12/08/07/52/eiffel-tower-3862939_960_720.jpg) no-repeat center/cover;
+    }
+    45%{
+        background: url(https://cdn.pixabay.com/photo/2022/10/22/13/41/paris-7539257_1280.jpg) no-repeat center/cover;     
+    }
+    50%{
+        background: url(https://cdn.pixabay.com/photo/2019/02/21/18/52/paris-4011964_1280.jpg) no-repeat top/cover;
+    }
+    70%{
+        background: url(https://cdn.pixabay.com/photo/2020/05/01/08/33/building-5115897_960_720.jpg) no-repeat top/cover;
+    }
+    100%{
+        background: url(https://cdn.pixabay.com/photo/2020/11/24/10/37/city-5772121_960_720.jpg) no-repeat top/cover;
+    }
+}
+p{
+    position: relative;
+    animation: marquee 3s infinite;
+}
+span{
+    color: purple;
+    animation: separate1 3s infinite;
+}
+@keyframes separate1 {
+    0%{
+        translate: 500px;
+        transform: scale(1.5);
+    } 
+    50%
+{
+
+}
+}
+@keyframes marquee {
+    0%{
+        translate: 500px;
+    }  
+    50%{
+        transform: scaleX(1.3);
+    }
+    100%{
+        transform: scaleX(1);
+    }  
+}
+
+
+
+/* madam aproach */
+p{
+    animation-name: slide;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+@keyframes slide {
+        0%{
+            transform: translateX(100vw);
+        }
+        100%{
+            transform: translateX(0vw) scale();
+        }
+}
+span{
+    animation: scaling 3s infinite;
+    display: inline-block;
+}
+@keyframes scaling {
+    100%{
+        transform: scale(1.5);
+        color: aqua;
+    } 
+}
+button{
+    padding: 10px 10px 5px 5px;
+    animation: css 10s infinite;
+    background-color: #92B901;
+    color: #fff;
+    border: none;
+}
+@keyframes css {
+    0% {
+    transform: rotate(0deg);
+    }
+    25% {
+    transform: rotate(20deg);
+    }
+    50% {
+    transform: translateX(80vw) rotate(360deg);
+    background: #1ec7e6;
+    }
+100% {
+    transform: translateX(0px);
+}
+}
+/* madam approach */
+.box{
+    height: 100px;
+    width: 100px;
+    background-color: #92B901;
+    animation: box 5s infinite;
+}
+@keyframes box {
+    50%{
+        transform: translate(70vw) rotate(180deg);
+        border-radius: 50%;
+        background-color: brown;
+    }
+    100%{
+        transform: translate(0vw) rotate(0deg);
+        border-radius: 0%;
+        background-color: violet;
+    }
+    
+}

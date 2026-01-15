@@ -1,0 +1,124 @@
+*{
+    border: 0px;
+    padding:0px;
+}
+    .box1{
+        width: 530px;
+        height: 155px;
+        border: 1px solid #a435f0;
+        border-left: 10px solid #a435f0;
+        border-radius: 5px;
+      
+    }
+    .box1:hover{
+        background-color: #e9eaf2 ;
+        border: none;  
+         width: 540px;
+        height: 155px;     
+    }
+.box1 img{
+    width: 64px;
+    height: 64px;
+}
+#box2{
+    height: 200px;
+    width: 200px;
+    border: 1px solid; 
+    background-image: linear-gradient(#1c4d90,#130b20);
+    border-radius: 10px;
+    color: #e4e1d9;
+    margin-left: 10px;
+    padding-left: 15px;
+    margin-top: 10px;
+}
+#price{
+    margin-top:45px ;
+    margin-left:10px;
+}
+#quality{
+    margin-top: 8px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+#Mobile{
+    margin-top: 25px;
+    font-weight: bold;
+    font-size: larger;
+}
+#box3{
+    height: 200px;
+    width: 200px;
+    border: 1px solid; 
+    background-image: linear-gradient(#1c3e6b,#130b20);
+    border-radius: 10px;
+    color: #e4e1d9;
+    margin-left: 10px;
+    padding-left: 15px;
+    margin-top: 20px;
+    padding-bottom: 10px;
+}
+#price2{
+    margin-top:45px ;
+    margin-left:10px;
+}
+#quality2{
+    margin-top: 8px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+#Mobile2{
+    margin-top: 25px;
+    font-weight: bold;
+    font-size: larger;
+}
+#box4{
+    height: 200px;
+    width: 200px;
+    border: 1px solid; 
+    background-image: linear-gradient(#56226b,#130b20);
+    border-radius: 10px;
+    color: #e4e1d9;
+    margin-left: 10px;
+    padding-left: 15px;
+    margin-top: 10px;
+    padding-bottom: 10px;
+}
+#price3{
+    margin-top:45px ;
+    margin-left:10px;
+}
+#quality3{
+    margin-top: 8px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+#Mobile3{
+    margin-top: 13px;
+    font-weight: bold;
+    font-size: larger;
+}
+#box5{
+    height: 200px;
+    width: 200px;
+    border: 1px solid; 
+    background-image: linear-gradient(#671c43,#130b20);
+    border-radius: 10px;
+    color: #e4e1d9;
+    margin-left: 10px;
+    padding-left: 15px;
+    margin-top: 10px;
+}
+#price4{
+    margin-top:13px ;
+    margin-left:10px;
+}
+#quality4{
+    margin-top: 8px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+#Mobile4{
+    margin-top: 25px;
+    font-weight: bold;
+    font-size: larger;
+}

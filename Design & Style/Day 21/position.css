@@ -1,0 +1,27 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    height: 70px;
+    background-color: blueviolet;
+    /* position: fixed; */
+    width: 100%;
+    top: 0;
+    position: sticky;
+    width: 100%;
+}
+p{
+    font-size: 5rem;
+    /* display: inline-block; */
+    /* margin-top: 55px; */
+}
+div{
+    height: 40px;
+    background-color: rgb(68,7,124);
+    text-align: center;
+    color: #fff;
+    padding: 10px;
+}

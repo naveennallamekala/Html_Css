@@ -1,0 +1,64 @@
+.card{
+    width: 390px;
+    border: 2px solid lightgray;
+    border-radius: 14px;
+}
+.card img{
+    width: 100%;
+    border-radius: 14px 14px 0px 0px;
+}
+.card-body{
+   padding: 20px; 
+}
+.card-body h3{
+    font-size: 19px;
+}
+.card-body p{
+    color: #595c73;
+}
+.reviews{
+    color: #595c73;
+    font-weight: bold;
+}
+.priceing{
+    margin-top: 10px;
+}
+.card-body button{
+    background-color: #c2e9eb;
+    color: #0d5261;
+    border: none;
+    font-weight: bold;
+    border-radius: 6px;
+    /* top/bottom left/right */
+    padding: 5px 15px;
+}
+.card-body s{
+    color: #595c73;
+}
+
+.card2{
+    width: 345px;
+    background-color: white;
+    margin-top: 50px;
+    border-radius: 14px;
+}
+.card2{
+    width: 100%;
+    border-radius: 14px 14px 0px 0px;
+}
+.card-body2{
+    padding: 20px;
+}
+.card-body2 button{
+    color: brown;
+    background-color: transparent;
+    border: 1px solid #502301;
+    padding: 5px 10px;
+}
+button{
+    cursor: pointer;
+}
+.container{
+    display: flex;
+    gap: 80px;
+}

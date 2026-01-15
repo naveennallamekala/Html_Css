@@ -1,0 +1,26 @@
+body{
+    margin: 0;
+}
+.con-vh{
+    height: 100vh;;
+}
+#container-1{
+    /* vh viewport height */
+    /* height: 100vh; */
+    /* background-color: hsl(218.82deg 34.23% 70.78%); */
+    /* background-image: url(https://cdn.pixabay.com/photo/2023/07/24/22/07/european-herring-gull-8147941_1280.jpg); */
+    /* background-repeat: no-repeat; */
+    /* background-position:bottom right ; */
+    /* background-size: cover; */
+    /* background-position: center center; */
+    /* background-attachment: fixed;  */
+    font-size: 150PX;
+background:no-repeat fixed url(https://cdn.pixabay.com/photo/2023/07/24/22/07/european-herring-gull-8147941_1280.jpg) center/cover
+/* background size not supported in single hand */
+/* we can use it with position/size */
+/* assignment:different background images */
+}
+#container-2{
+    /* height: 100vh; */
+    background:url(./fashion.jpg) no-repeat top/cover;
+}

@@ -1,0 +1,30 @@
+p:hover{
+    background-color: aquamarine;
+}
+p::first-letter{
+    color: rgb(0, 89, 89);
+    /* background-color: blue; */
+}
+p::first-line{
+    color: blueviolet;
+}
+p::selection{
+    color: bisque;
+    background-color: red;
+}
+p::before{
+    content: "😍";
+}
+p::after{
+    content: "🥱🫠";
+}
+img:hover{
+content:url(https://static-production.npmjs.com/6bf09f9948c3044dbb2c7ed8b85098dc.png);
+}
+input::placeholder{
+    color: navy;
+    font-size: 20px;
+}
+ol li::marker{
+    color: navy;
+}

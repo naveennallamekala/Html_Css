@@ -1,0 +1,94 @@
+img{
+    height: 50px;
+    width: 50px;
+    background-color: paleturquoise;
+    /* animation-name: animation;
+    animation-duration: 30s; */
+    object-fit: cover;
+}
+
+img[alt="img1"]{
+    animation: img1 10s 4s infinite;
+}
+img[alt="img2"]{
+    animation: img2 10s 4s infinite;
+}
+@keyframes img1 {
+    0%{
+        border-radius: 0% 80%;
+        content: url(https://cdn.pixabay.com/photo/2018/12/08/07/52/eiffel-tower-3862939_960_720.jpg);
+    }
+    20%{
+        content: url(https://cdn.pixabay.com/photo/2022/10/22/13/41/paris-7539257_1280.jpg);        
+    }
+    40%{
+        content: url(https://cdn.pixabay.com/photo/2020/05/01/08/33/building-5115897_960_720.jpg);        
+    }
+    50%{
+        border-radius: 80% 0%;
+        content: url(https://cdn.pixabay.com/photo/2019/02/21/18/52/paris-4011964_1280.jpg);
+    }
+    70%{
+        content: url(https://cdn.pixabay.com/photo/2020/05/01/08/33/building-5115897_960_720.jpg);
+    }
+    90%
+    {
+        content: url(https://cdn.pixabay.com/photo/2020/11/24/10/37/city-5772121_960_720.jpg);
+    }
+}
+@keyframes img2 {
+    0%{
+        border-radius: 0% 80%;
+        content: url(https://cdn.pixabay.com/photo/2025/07/21/15/20/eve-9726477_960_720.jpg);
+    }
+    20%{
+        content: url(https://cdn.pixabay.com/photo/2020/11/24/10/37/city-5772121_960_720.jpg);
+    }
+    40%{
+        content: url(https://cdn.pixabay.com/photo/2019/02/21/18/52/paris-4011964_1280.jpg);
+    }
+    50%{
+        border-radius: 80% 0%;
+        content: url(https://cdn.pixabay.com/photo/2020/05/01/08/33/building-5115897_960_720.jpg);
+    } 
+    70%{
+        content: url(https://cdn.pixabay.com/photo/2022/10/22/13/41/paris-7539257_1280.jpg);
+    }
+    90%{
+        content: url(https://cdn.pixabay.com/photo/2018/12/08/07/52/eiffel-tower-3862939_960_720.jpg);
+    }
+}
+/* img[alt="cat"]{
+    animation: cat 10s infinite;
+}
+@keyframes cat {
+    from{
+        transform: rotateY(0deg);
+    }
+    to{
+        transform: rotateY(360deg);
+        content: url(https://cdn.pixabay.com/photo/2024/01/29/20/40/cat-8540772_960_720.jpg);
+    }   
+}
+img[alt="cat1"]{
+    animation: cat1 10s infinite;
+} */
+/* .section{
+    /* margin-top: 30px;
+    height: 50px;
+    width: 50px;
+    background-color: paleturquoise;
+    animation-name: animation1;
+    animation-duration: 30s;
+    object-fit: cover;
+} */
+/* @keyframes cat1 {
+        from{
+            transform: rotateY(360deg);
+        }
+    to{
+        transform: rotateY(0deg);
+        content: url(https://cdn.pixabay.com/photo/2014/04/13/20/49/cat-323262_960_720.jpg);
+
+    }     
+} */

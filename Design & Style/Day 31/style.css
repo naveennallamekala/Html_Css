@@ -1,0 +1,21 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container {
+  display: flex;
+  /* gap: 20px; */
+  align-items: center;
+  margin: 50px;
+}
+.middle{
+    padding: 20px;
+    font-weight: bold;
+}
+.line {
+width: 80px;
+height: 7px;
+display: inline-block;
+border-top: 1px solid grey;
+}

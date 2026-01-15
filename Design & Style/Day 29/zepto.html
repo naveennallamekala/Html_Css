@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./Zepto.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+        section{
+    display: flex;
+    gap: 20px;
+    
+}
+.container{
+    height: 350px;
+    width: 200%;
+    /* border: solid; */
+    margin-bottom:40px ;
+  
+}
+h1{
+    font-family: "Merienda", cursive;
+    color:darkmagenta;
+}
+.image{
+    height: 180px;
+    width: 180px;
+    border: 1px solid grey;
+    border-radius: 7px;
+    position: relative;
+    overflow: hidden;
+}
+
+img{
+    height: 180px;
+    width: 180px;
+    position: absolute;
+    
+    
+    
+}
+img:hover{
+    
+    transform: scale(1.1);
+}
+button{
+    height: 30px;
+    width: 60px;
+    position: absolute;
+    bottom:10px;
+    left: 110px;
+    border-radius: 6px;
+    border: none;
+    color: #f9105e;
+    font-weight: bold;
+    box-shadow: 0px 0px 0px 4px #f9105e;
+}
+.color{
+    background-color: rgb(219, 234, 236);
+    color: rgb(4, 129, 151);
+}
+#textcolor{
+    color: green;
+}
+
+.content{
+    margin-top: 16px;
+    /* padding: 15px;   */
+    word-spacing: 0px;
+}
+i{
+    color: green;
+}
+/* --------------------------- */
+/* ---------------------------- */
+.howitworks{
+    height: 400px;
+    width: 100%;
+    
+}
+.box1{
+    height: 250px;
+    width: 250px;
+    border: 1px solid rgb(129, 127, 127);
+    display: inline;
+    margin-left: 140px;
+    margin-top: 50px;
+    border-radius: 7px;
+    box-shadow: 0px 1px 4px 2px rgb(100, 99, 99);
+    position: relative;
+}
+.box1 img{
+    height:100px;
+    width: 100px;
+    position: absolute;
+    top: 10px;
+    left: 80px;
+
+}
+.box1 span{
+    position: absolute;
+    bottom: 20px;
+    left: 5px;
+    color: gray;
+    text-align: center;
+
+}
+.center{
+    text-align: center;
+}
+h4{
+    position: absolute;
+    top: 100px;
+    text-align: center;
+    left: 70px;
+}
+.ftr{
+    height: 200px;
+    width: 200px;
+   
+    
+}
+.zepto{
+    height: 50px;
+    width: 50px;
+}
+.ftr i{
+    color: grey;
+   position: relative;
+   top: 40px;
+}
+.copyrights{
+    position: relative;
+    top: 40px;
+    left: 0;
+} 
+footer{
+    display: flex;
+    gap: 180px;
+}
+.lastbtn{
+    position: relative;
+    top: 5px;
+    left: 5px;
+    box-shadow: none;
+    width: 180px;
+    color: black;
+    border: 1px solid lightgrey;
+    
+}
+.lastbtn i{
+    position: relative;
+    top: 2px;
+    font-size: 25px;
+}
+.lastbtn1{
+    position: relative;
+    top: 5px;
+    left: 5px;
+    box-shadow: none;
+    width: 180px;
+    color: black;
+    border: 1px solid lightgrey;
+    
+}
+.playstore{
+    height: 20px;
+    width: 20px;
+}
+    </style>
+</head>
+<body>
+    <h1>Zepto</h1>
+    <h2><strong>Statify Your Crisp Cravings</strong></h2>
+    <section>
+    <div class="container">
+        <div class="image">
+            <img src="./bingo.png" alt="">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹36 </strong><s>₹50</s> <span class="textcolor"><strong>SAVE₹14</strong></span></span><br>
+        <span>84g</span><br>
+        <span>Cheetos Masala Balls, <br>Crispy Chips&Snacks</span><br>
+        <span class="color">Crispy&Crunchy</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.6(22.6k)</span>
+        </div>
+    </div>
+    <!-- ------------------------------ -->
+     <div class="container">
+        <div class="image">
+            <img src="./cheetos.png" alt="">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹10 </strong></span><br>
+        <span>28g</span><br>
+        <span>Cheetos cheese puffs,<br>Crispy Chips&Snacks</span><br>
+        <span class="color">Cheese</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.6(22.6k)</span>
+        </div>
+    </div>
+    <!-- ------------------------------ -->
+     <div class="container">
+        <div class="image">
+            <img src="./c87e08f807df0a3965e282e01f312f36.png" alt="">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹10 </strong></span><br>
+        <span>28g</span><br>
+        <span>Cheetos Masala Balls,<br>Crispy Chips&Snacks</span><br>
+        <span class="color">Crispy&Crunchy</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.6(22.6k)</span>
+        </div>
+    </div>
+    <!-- ------------------------------ -->
+     <div class="container">
+        <div class="image">
+            <img src="./bc2711ba7b65b8a27abfea67f0d7c22f.png" alt="">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹20 </strong></span><br>
+        <span>52g</span><br>
+        <span>kurkure yummy,<br>puffcorn yummy....</span><br>
+        <span class="color">Cheese</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.6(22.6k)</span>
+        </div>
+    </div>
+    <!-- ------------------------------ -->
+     <div class="container">
+        <div class="image">
+            <img src="./b8291f036c6b121b15212b8f0c010a07.png" alt="">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹34 </strong><s>₹50</s> <span id="textcolor"><strong>SAVE₹16</strong></span></span><br>
+        <span>84g</span><br>
+        <span>Cheetos Masala Balls,<br>Crispy Chips&Snacks</span><br>
+        <span id="color">Crispy&Crunchy</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.6(22.6k)</span>
+        </div>
+    </div>
+    <!-- ------------------------------ -->
+     <div class="container">
+        <div class="image">
+            <img src="./aa3e6565b80c78ee999cb8bf53a875fd.png" alt="">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹20 </strong></span><br>
+        <span>78g</span><br>
+        <span>Cheetos Masala Balls,<br>Crispy Chips&Snacks</span><br>
+        <span class="color">Crispy&Crunchy</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.6(22.6k)</span>
+        </div>
+    </div>
+    <!-- ------------------------------ -->
+     
+     <div class="container">
+        <div class="image">
+            <img src="./76998d3c2793e1d369baabec091265a7.png" alt="">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹16</strong><s>₹50</s> <span id="textcolor"><strong>SAVE₹34</strong></span></span><br>
+        <span>84g</span><br>
+        <span>Cheetos Masala Balls,<br>Crispy Chips&Snacks</span><br>
+        <span class="color">Crispy&Crunchy</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.6(22.6k)</span>
+        </div>
+    </div>
+    <!-- ------------------------------ -->
+     <div class="container">
+        <div class="image">
+            <img src="./fab14edc3fa4af2e9fb796c9b0222adb.png" alt="">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹27 </strong></span>
+            <s>₹30</s> <span id="textcolor"><strong>SAVE₹3</strong></span> <br>
+        <span>94g</span><br>
+        <span>Lays masala munch,<br>Crispy Chips&Snacks</span><br>
+        <span class="color">Crispy&Crunchy</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.6(22.6k)</span>
+        </div>
+    </div>
+    </section>
+    <!-- ------------------------------ -->
+     <!-- ----------------------------- -->
+      <h2>Party Essentials</h2>
+      <section>
+      <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-1200-1200,pr-true,f-auto,q-80/inventory/product/b3ce2fa2-3afa-4582-a5f0-556f4de5f184-/tmp/20230302-1441191.jpeg" alt="" class="partyimage">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹194 </strong><s>₹299</s> <span id="textcolor"><strong>SAVE₹102</strong></span></span><br>
+        <span>1pack(47pcs)</span><br>
+        <span>party Propz Golden<br>Birthday Decoration...</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.3(2.6k)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-1200-1200,pr-true,f-auto,q-80/cms/product_variant/c7ba700f-8a3b-4189-9859-3272106afd70.jpeg" alt="" class="partyimage">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹289 </strong><s>₹379</s> <span id="textcolor"><strong>SAVE₹90</strong></span></span><br>
+        <span>1pack(44pcs)</span><br>
+        <span>party Propz Golden<br>Ballons Decoration...</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4(189)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-1200-1200,pr-true,f-auto,q-80/cms/product_variant/5100593c-49e6-4f7e-85ce-2ac69f72fb34.jpeg" alt="" class="partyimage">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹117 </strong><s>₹129</s> <span id="textcolor"><strong>SAVE₹12</strong></span></span><br>
+        <span>1pack(25pcs)</span><br>
+        <span>party Propz Golden<br>Face expression latex...</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.5(1.4k)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-1500-1500,pr-true,f-auto,q-80/cms/product_variant/fffbdda1-af26-4d98-b92a-0b75d32c4d60.jpg" alt="" class="partyimage">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹224 </strong><s>₹279</s> <span id="textcolor"><strong>SAVE₹55</strong></span></span><br>
+        <span>1pack(100pcs)</span><br>
+        <span>party Propz Golden<br>Birthday Decoration...</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.3(262k)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-1200-1200,pr-true,f-auto,q-80/cms/product_variant/498c6f8b-afe1-423e-9fc4-cfec5da57beb.jpg" alt="" class="partyimage">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹73 </strong><s>₹120</s> <span id="textcolor"><strong>SAVE₹47</strong></span></span><br>
+        <span>1pack(30pcs)</span><br>
+        <span>party Propz Golden<br>Birthday Decoration...</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>5(411)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-1200-1200,pr-true,f-auto,q-80/cms/product_variant/5be8a042-041b-4e24-8534-b2bc2ec4e611.jpeg" alt="" class="partyimage">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹94 </strong><s>₹149</s> <span id="textcolor"><strong>SAVE₹55</strong></span></span><br>
+        <span>1pack(25pcs)</span><br>
+        <span>party Propz Golden<br>red heart Decoration...</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.3(2.6k)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-1200-1200,pr-true,f-auto,q-80/cms/product_variant/ef6a62c8-5fa8-4142-a92e-6840a2db4ca3.jpeg" alt="" class="partyimage">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹194 </strong><s>₹299</s> <span id="textcolor"><strong>SAVE₹102</strong></span></span><br>
+        <span>1pack(47pcs)</span><br>
+        <span>party Propz Golden<br>Birthday Decoration...</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.3(2.6k)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-1095-1098,pr-true,f-auto,q-80/inventory/product/2b9f70e6-7cdd-4628-9791-73899de2ea11-17g8g7EqD-I4x2Zv9_AC2bT4cpaa3n2pv.jpeg" alt="" class="partyimage">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹100 </strong><s>₹125</s> <span id="textcolor"><strong>SAVE₹25</strong></span></span><br>
+        <span>1pack(35pcs)</span><br>
+        <span>party Propz Golden<br>Birthday Decoration...</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.3(2.6k)</span>
+        </div>
+    </div>
+    </section>
+    <!-- --------------------------------- -->
+     <!-- -------------------------------- -->
+    <h2>Lighten up!</h2>
+      <section>
+      <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-500-500,pr-true,f-auto,q-80/cms/product_variant/a2fcfb39-a462-44ad-bbab-b35a1095f694.jpg" alt="" class="partyimage">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹109 </strong><s>₹999</s> <span id="textcolor"><strong>SAVE₹890</strong></span></span><br>
+        <span>1pc</span><br>
+        <span>Desidiya Usb Operated<br>Decorative Led String...</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.3(2.6k)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-1200-1200,pr-true,f-auto,q-80/cms/product_variant/f949c8d6-1b46-419b-b613-3202b97fe1a0.jpg" alt="" class="partyimage">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹419 </strong><s>₹999</s> <span id="textcolor"><strong>SAVE₹580</strong></span></span><br>
+        <span>1pc</span><br>
+        <span>Desidiya Christmas<br>Decoration Led...</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4(189)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-1500-1500,pr-true,f-auto,q-80/cms/product_variant/239f2a09-9084-4fbc-847d-dae64ee7faf8.jpg" alt="" class="partyimage">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹439 </strong><s>₹1299</s> <span id="textcolor"><strong>SAVE₹860</strong></span></span><br>
+        <span>1pc</span><br>
+        <span>Desidiya 3D moon<br>Lamp Multicolour...</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.5(1.4k)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-745-720,pr-true,f-auto,q-80/cms/product_variant/939f1403-4f9f-4ade-a5c7-d1cd6a8ea634.jpeg" alt="" class="partyimage">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹185 </strong><s>₹999</s> <span id="textcolor"><strong>SAVE₹814</strong></span></span><br>
+        <span>1set</span><br>
+        <span>Desidiya Dynamic<br>Lights...</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.3(262k)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-1200-1200,pr-true,f-auto,q-80/cms/product_variant/c55ed6b3-a123-47e0-bd85-646a308d266e.jpeg" alt="" class="partyimage">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹229 </strong><s>₹1999</s> <span id="textcolor"><strong>SAVE₹1770</strong></span></span><br>
+        <span>1pc</span><br>
+        <span>Desidiya Multicolor<br>Decorative Led lights...</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>5(411)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-1200-1200,pr-true,f-auto,q-80/cms/product_variant/e7e71659-7a5d-44aa-a1fc-3c23f54272b5.jpg" alt="" class="partyimage">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹466 </strong><s>₹999</s> <span id="textcolor"><strong>SAVE₹533</strong></span></span><br>
+        <span>1pc</span><br>
+        <span>party Propz Golden<br>red heart Decoration...</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.3(2.6k)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-1066-1074,pr-true,f-auto,q-80/cms/product_variant/d81e6c99-6b91-4c72-988d-3f3500705573.jpeg" alt="" class="partyimage">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹1999 </strong><s>₹299</s> <span id="textcolor"><strong>SAVE₹102</strong></span></span><br>
+        <span>1pc</span><br>
+        <span>party Propz Golden<br>Birthday Decoration...</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.3(2.6k)</span>
+        </div>
+    </div>
+    </section>
+    <!-- ------------------------- -->
+     <!-- ------------------------ -->
+      <h2>Bath Essentials</h2>
+      <section>
+        <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-1200-1200,pr-true,f-auto,q-80/cms/product_variant/118803ee-d396-4092-909a-51d248d84377.jpeg" alt="" class="partyimage">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹69 </strong><s>₹122</s> <span id="textcolor"><strong>SAVE₹53</strong></span></span><br>
+        <span>1pc</span><br>
+        <span>Joyo Plastic Fantasy<br>Hand Soap Dispenser...</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.3(2.6k)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-1500-1500,pr-true,f-auto,q-80/cms/product_variant/174b22d5-0675-4ce4-aa27-38655156f7c8.jpg" alt="" class="partyimage">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹569 </strong><s>₹705</s> <span id="textcolor"><strong>SAVE₹136</strong></span></span><br>
+        <span>1pc</span><br>
+        <span>Nayaza Square Ring<br>Bucket Funk-25l...</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.3(2.6k)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-1500-1500,pr-true,f-auto,q-80/cms/product_variant/b6c8ce3b-9eef-482b-9321-796a1a2a5686.jpg" alt="" class="partyimage">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹175</strong><s>₹399</s> <span id="textcolor"><strong>SAVE₹224</strong></span></span><br>
+        <span>1pc</span><br>
+        <span>Sparkmate By Crystal<br>Premium Soap...</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.3(2.6k)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-1200-1200,pr-true,f-auto,q-80/cms/product_variant/ba33150a-2611-47fb-affc-12b27eb89a9f.jpeg" alt="" class="partyimage">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹251 </strong><s>₹279</s> <span id="textcolor"><strong>SAVE₹28</strong></span></span><br>
+        <span>1pc</span><br>
+        <span>Nayasa Stylo Soap<br>Dispenser...</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.3(2.6k)</span>
+        </div>
+    </div>
+      </section>
+     <!-- ------------------------------- -->
+      <!-- ------------------------------ -->
+       <h2>Pen Down Your Ideas!</h2>
+       <section>
+          <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-957-919,pr-true,f-auto,q-80/cms/product_variant/1f7c2357-90d3-45f7-8019-17d8a6ce4c2c.jpeg" alt="">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹102 </strong><s>₹150</s> <span class="textcolor"><strong>SAVE₹48</strong></span></span><br>
+        <span>1pack(3pcs)</span><br>
+        <span>Single Line Longbook <br>120 pages-pack of3....</span><br>
+        <span class="color">pages-120</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.6(22.6k)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-871-871,pr-true,f-auto,q-80/cms/product_variant/10c65e2d-4781-48ee-ae7c-4234999c7c3d.jpeg" alt="">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹95 </strong><s>₹135</s> <span class="textcolor"><strong>SAVE₹40</strong></span></span><br>
+        <span>1pack(3pcs)</span><br>
+        <span>Single Line Longbook <br>120 pages-pack of3....</span><br>
+        <span class="color">pages-120</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.6(22.6k)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-4000-4000,pr-true,f-auto,q-80/cms/product_variant/7637d309-d68f-4857-8e84-daeaa9c4158b.jpeg" alt="">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹129 </strong><s>₹170</s> <span class="textcolor"><strong>SAVE₹41</strong></span></span><br>
+        <span>1pc</span><br>
+        <span> Classmate Single Line Longbook <br>120 pages-pack of3....</span><br>
+        <span class="color">pages-160</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.6(22.6k)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-1000-1000,pr-true,f-auto,q-80/cms/product_variant/07a68179-153d-4a9b-9740-58a24a410f5e.jpeg" alt="">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹132 </strong><s>₹145</s> <span class="textcolor"><strong>SAVE₹13</strong></span></span><br>
+        <span>1pc</span><br>
+        <span>Classmate PULSE <br>120 pages-pack of3....</span><br>
+        <span class="color">pages-120</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.6(22.6k)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-1280-1280,pr-true,f-auto,q-80/cms/product_variant/08d6153e-504d-494d-bf4b-0c6de9e11476.jpg" alt="">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹49 </strong><s>₹55</s> <span class="textcolor"><strong>SAVE₹6</strong></span></span><br>
+        <span>1pc</span><br>
+        <span>Classmate a4 ruled  <br>120 pages-pack of3....</span><br>
+        <span class="color">pages-120</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.6(22.6k)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-402-474,pr-true,f-auto,q-80/cms/product_variant/95473336-97af-48ff-9e4c-fb523e1a6ea5.jpeg" alt="">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹163 </strong><s>₹185</s> <span class="textcolor"><strong>SAVE₹22</strong></span></span><br>
+        <span>1pc</span><br>
+        <span>Classmate a4 ruled  <br>120 pages-pack of3....</span><br>
+        <span class="color">pages-120</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.6(22.6k)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-4000-4000,pr-true,f-auto,q-80/cms/product_variant/1d840f06-b16f-4de2-814a-56160af3dc50.jpeg" alt="">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹51 </strong><s>₹55</s> <span class="textcolor"><strong>SAVE₹4</strong></span></span><br>
+        <span>1pc</span><br>
+        <span>Classmate a$ ruled  <br>120 pages-pack of3....</span><br>
+        <span class="color">pages-120</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.6(22.6k)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-1000-1000,pr-true,f-auto,q-80/cms/product_variant/486826be-0a04-48cb-94a4-eaa2bd1aeb79.jpeg" alt="">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹36 </strong><s>₹50</s> <span class="textcolor"><strong>SAVE₹14</strong></span></span><br>
+        <span>84g</span><br>
+        <span>Cheetos Masala Balls, <br>Crispy Chips&Snacks</span><br>
+        <span class="color">Crispy&Crunchy</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.6(22.6k)</span>
+        </div>
+    </div>
+       </section>
+       <!-- --------------------------- -->
+        <!-- -------------------------- -->
+         <h2>Get Your Electronic Needs</h2>
+         <section>
+            <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-4167-4167,pr-true,f-auto,q-80/cms/product_variant/55682f9c-1e5d-499c-abe4-9e94da46900a.jpg" alt="">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹1299 </strong><s>₹2499</s> <span class="textcolor"><strong>SAVE₹1.2k</strong></span></span><br>
+        <span>1pc</span><br>
+        <span>Ambrane Aerosync PB <br>5A PowerBank..</span><br>
+        
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.6(22.6k)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-679-679,pr-true,f-auto,q-80/cms/product_variant/fd520837-8591-4d06-bf14-2e09ace80357.jpg " alt="">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹249 </strong><s>₹699</s> <span class="textcolor"><strong>SAVE₹450</strong></span></span><br>
+        <span>1pc</span><br>
+        <span>Ambrane Aerosync  <br>Type A To *pin....</span><br>
+        
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.6(22.6k)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-600-600,pr-true,f-auto,q-80/cms/product_variant/31e26d36-7837-4cd9-8f4b-15bbd712f3bf.jpg" alt="">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹1399 </strong><s>₹2999</s> <span class="textcolor"><strong>SAVE₹1.6k</strong></span></span><br>
+        <span>1pc</span><br>
+        <span>Urban 10000Mah nano<br>Slim PowerBank..</span><br>
+        
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.6(22.6k)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-1000-1000,pr-true,f-auto,q-80/cms/product_variant/9a3c554d-727c-4125-9ec4-207571fbe75f.jpeg" alt="">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹741 </strong><s>₹3499</s> <span class="textcolor"><strong>SAVE₹2.8k</strong></span></span><br>
+        <span>1pc</span><br>
+        <span>Urban 10000Mah nano <br>link-black...</span><br>
+        
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.6(22.6k)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-2300-2008,pr-true,f-auto,q-80/cms/product_variant/ab449b37-426d-418b-9e10-33ed6cb98f85.jpeg" alt="">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹892</strong><s>₹2999</s> <span class="textcolor"><strong>SAVE₹2.1k</strong></span></span><br>
+        <span>1pc</span><br>
+        <span>Urban 10000Mah Ultra <br>link-Blue....</span><br>
+        
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.6(22.6k)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-1500-1500,pr-true,f-auto,q-80/cms/product_variant/437aa74a-5fca-457a-b2cd-0bc06cc0afa4.jpg" alt="">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹1013 </strong><s>₹4999</s> <span class="textcolor"><strong>SAVE₹4.0k</strong></span></span><br>
+        <span>1pc</span><br>
+        <span>Urban 10000Mah Ultra <br>Wireless Magsafe....</span><br>
+        
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.6(22.6k)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-2100-2100,pr-true,f-auto,q-80/cms/product_variant/1e70467a-49fb-4f3b-8ae7-5721635ce98c.jpg" alt="">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹449 </strong><s>₹550</s> <span class="textcolor"><strong>SAVE₹101</strong></span></span><br>
+        <span>1pc</span><br>
+        <span>Urban 10000Mah Ultra <br>link-Blue....</span><br>
+        
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.6(22.6k)</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image">
+            <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-1500-1000,pr-true,f-auto,q-80/cms/product_variant/df6acc32-5acd-41f9-8212-82d015640c3a.jpg" alt="">
+            <button>ADD</button>
+        </div>
+        <div class="content">
+        <span><strong>₹2499</strong><s>₹4999</s> <span class="textcolor"><strong>SAVE₹2.5k</strong></span></span><br>
+       <span>1pc</span><br>
+        <span>Urban 10000Mah Ultra <br>link-Blue....</span><br>
+        <span><span class="size"><i class="bi bi-star-fill"></i></span>4.6(22.6k)</span>
+        <span class="color">No Cost EMI</span><br>
+        </div>
+    </div>
+         </section>
+         <!-- -------------------------- -->
+          <!-- ------------------------- -->
+    <h2 class="center">How it Works</h2>
+   
+    <section class="howitworks">
+        <div class="box1">
+            <img src="https://cdn.zeptonow.com/web-static-assets-prod/artifacts/13.6.0/images/pdp/place-order.svg" alt="">
+            <h4>Open the App</h4>
+            <span>Choose from over 7000 products across groceries, fresh fruits & veggies, meat, pet care, <br>beauty items & more</span>
+            </div>
+       <div class="box1">
+                <img src="https://cdn.zeptonow.com/web-static-assets-prod/artifacts/13.6.0/images/pdp/do-not-blink.svg" alt="">
+                <h4>Place an order</h4>
+                <span>Add your favourite items to the cart & avail the best offers</span>
+        </div>
+        <div class="box1">
+                    <img src="https://cdn.zeptonow.com/web-static-assets-prod/artifacts/13.6.0/images/pdp/enjoy.svg" alt="">
+                    <h4>Get free delivery</h4>
+                    <span>Experience lighting-fast speed & <br> get all your items delivered in 10  <br>minutes</span>
+
+         </div>
+            
+        </div>
+    </section>
+    <hr>
+    <footer>
+       <div class="ftr">
+          <img src="https://cdn.zeptonow.com/web-static-assets-prod/artifacts/13.6.0/images/logo.svg" alt="" class="zepto">
+          <i class="bi bi-instagram"></i><i class="bi bi-twitter"></i><i class="bi bi-facebook"></i><i class="bi bi-linkedin"></i><br>
+          <span class="copyrights">© Zepto Marketplace Private Limited</span>
+       </div> 
+       <div class="ftr">
+         <span>Home</span><br>
+         <span>Delivery Address</span><br>
+         <span>Careers</span><br>
+         <span>Customer Support</span><br>
+         <span>Press</span><br>
+         <span>Mojo-a Zepto Blog</span>
+       </div>
+       <div class="ftr">
+         <span>Privacy Policy</span><br>
+         <span>Terms of Use</span><br>
+         <span>Responsible Disclosure Policy</span><br>
+         <span>Sell on Zepto</span><br>
+         <span>Deliver with Zepto</span><br>
+         <span>Franchise with Zepto</span>
+       </div>
+       <div class="ftr">
+        <span>Download App</span><br>
+        <button class="lastbtn1"><img src="https://cdn.zeptonow.com/web-static-assets-prod/artifacts/13.6.0/images/app-stores/play-store.svg" alt="" class="playstore" >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Get it on playstore</button><br>
+        <button class="lastbtn"><i class="bi bi-apple"></i>Get it on app store</button>
+       </div>
+    </footer>
+    
+</body>
+</html>

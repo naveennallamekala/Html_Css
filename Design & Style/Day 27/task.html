@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flip Text</title>
+  <link href="https://fonts.googleapis.com/css?family=Roboto:700" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      text-align: center;
+      background: #f5f5f5;
+    }
+
+    #container {
+      font-size: 36px;
+      font-weight: bold;
+      color: #999;
+      text-transform: uppercase;
+      padding-top: 200px;
+    }
+
+    #flip {
+      display: inline-block;
+      height: 45px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    #flip .words {
+      display: block;
+      animation: moveWords 6s infinite;
+    }
+
+    #flip div {
+      height: 45px;
+      line-height: 45px;
+      padding: 0 10px;
+    }
+
+    #flip div:nth-child(1) { background: #4ec7f3; color: white; }
+    #flip div:nth-child(2) { background: #42c58a; color: white; }
+    #flip div:nth-child(3) { background: #DC143C; color: white; }
+
+    @keyframes moveWords {
+      0% { transform: translateY(0); }
+      33.33% { transform: translateY(-45px); }
+      66.66% { transform: translateY(-90px); }
+      100% { transform: translateY(-135px); }
+    }
+  </style>
+</head>
+<body>
+  <div id="container">
+    Make
+    <div id="flip">
+      <div class="words">
+        <div>Work</div>
+        <div>Lifestyle</div>
+        <div>Everything</div>
+      </div>
+    </div>
+    Awesome!
+  </div>
+</body>
+</html>

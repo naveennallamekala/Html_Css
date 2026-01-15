@@ -1,0 +1,34 @@
+   /* tag selector */
+        /* div{
+            height: 250px;
+            width: 250;
+            background-color: blueviolet;
+        }
+        attribiute selector  
+        p{
+            color: aqua;
+            background-color: blue;
+        } */
+        /* h1{
+            color: maroon;
+        }
+         h2{
+            color: maroon;
+        }
+         h3{
+            color: maroon;
+        } */
+/* group selector  */
+/* h1,h3,h5{
+            color: maroon;
+        } */
+/* universal selector */
+/* * {
+    color: maroon;
+} */
+ .demo{
+    color: aqua;
+ }
+ #bg1{
+    background-color: azure;
+ }

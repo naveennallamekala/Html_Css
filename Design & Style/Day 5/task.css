@@ -1,0 +1,10 @@
+/* div{
+    border-style: solid;
+    border-top: 2px;
+    border-color: red ;
+} */
+div{
+    border: 3px solid red;
+    /* get to border on top */
+    border-top: 2px dashed yellow
+}

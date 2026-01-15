@@ -1,0 +1,57 @@
+.div{
+    height: 100px;
+    width: 100px;
+    border: solid;
+    transition: transform 5s;
+}
+.div:hover{
+    /* 3D  */
+    /* deg */
+    transform: rotateX(30deg); /*top and bottom*/
+    transform: rotateY(180deg);/*left and right*/
+    transform: rotateY(150deg); /*all angles */
+    transform :skewX(30deg);
+    transform: skewY(-30deg);
+    /* transform: skew(30deg,30deg); */
+}
+/* img{
+    height: 250px;
+    width: 250px;
+    transition: transform 5s;
+}
+img:hover{
+    transform: rotateX(60deg);
+    transform: skewX(50deg);
+    transform: skewY(70deg);
+    transform: skew(50deg,-50deg);
+} */
+.div1{
+    height: 100px;
+    width: 100px;
+    border: solid;
+    transition: transform 5s;
+}
+.div1:hover{
+    /* increase 1⬆️ or decrease 1⬇️ */
+    transform: scaleX(1.1);
+    transform: scaleY(0.5);
+    transform: scale(1.2,0.3);
+}
+.div2{
+    height: 178px;
+    width: 178px;
+    overflow: hidden;
+    margin-top: 30px;
+    margin-left: 30px;
+    border: solid;
+}
+.div2 img{
+    width: 100%;
+    transition: 0.4s;
+    
+}
+.div2 img:hover{
+    transform: scale(1.2);
+}
+
+scaling effect for 15 images

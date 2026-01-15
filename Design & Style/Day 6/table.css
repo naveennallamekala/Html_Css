@@ -1,0 +1,33 @@
+#table1{
+   border-collapse: collapse; 
+}
+thead tr{
+    background-color: rgba(20, 20, 188, 0.929);
+    color: white;
+}
+#table1 tbody tr:nth-child(even){
+    background-color: rgba(128, 128, 128, 0.114);
+}
+#table1 tbody tr:nth-child(3){
+    color: rgba(20, 20, 188, 0.929);
+    border-top: 2px solid rgba(20, 20, 188, 0.929) ;
+    border-bottom: 2px solid rgba(20, 20, 188, 0.929) ;
+}
+#table1 tbody tr:last-child {
+    border-bottom: 3px solid rgba(20, 20, 188, 0.929);
+}
+#table1 thead tr th:first-child{
+   border-top-left-radius: 5px;
+}
+#table1 thead tr th:last-child{
+   border-top-right-radius: 5px;
+}
+#table1 tbody tr td:last-child{
+    border-bottom-left-radius: 5px;
+}
+#table1 tbody tr:last-child td:first-child {
+    border-bottom-left-radius: 5px;
+}
+#table1 tbody tr:last-child td:last-child {
+    border-bottom-right-radius: 5px;
+}

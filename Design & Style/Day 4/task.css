@@ -1,0 +1,12 @@
+/* .shop:link,:active{
+    color:green
+} */
+.shop:visited{
+    color: orange;
+}
+.shop:hover{
+    text-decoration: none;
+}
+.shop:hover{
+    color: red;
+}
